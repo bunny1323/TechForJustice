@@ -1,0 +1,425 @@
+{
+  "cases": [
+
+    {
+      "id": "CASE-001",
+      "category": "Income Tax",
+      "legalProvisions": ["Section 148", "Section 147"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2022,
+      "claimAmount": 9.2,
+      "outcome": "government_lost",
+      "department": "Income Tax Department",
+      "summary": "Reassessment notice under Section 148 quashed. Court held that reasons recorded for reopening were vague and did not constitute tangible material.",
+      "nlpReference": "NLP 2010 §5.3"
+    },
+
+    {
+      "id": "CASE-002",
+      "category": "Income Tax",
+      "legalProvisions": ["Section 148", "Section 147"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2021,
+      "claimAmount": 14.1,
+      "outcome": "government_lost",
+      "department": "Income Tax Department",
+      "summary": "Reopening of assessment held invalid. Department failed to establish that income had escaped assessment within the meaning of Section 147.",
+      "nlpReference": "NLP 2010 §5.3"
+    },
+
+    {
+      "id": "CASE-003",
+      "category": "Income Tax",
+      "legalProvisions": ["Section 148"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2020,
+      "claimAmount": 7.8,
+      "outcome": "government_lost",
+      "department": "Income Tax Department",
+      "summary": "Notice under Section 148 issued beyond limitation period. Court held the reassessment proceedings were time-barred and without jurisdiction.",
+      "nlpReference": "NLP 2010 §5.3"
+    },
+
+    {
+      "id": "CASE-004",
+      "category": "Income Tax",
+      "legalProvisions": ["Section 148", "Section 147"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2019,
+      "claimAmount": 22.0,
+      "outcome": "government_won",
+      "department": "Income Tax Department",
+      "summary": "Reassessment upheld. Court found that the Assessing Officer had tangible material in the form of a survey report to form a reasonable belief that income had escaped assessment.",
+      "nlpReference": "NLP 2010 §5.3"
+    },
+
+    {
+      "id": "CASE-005",
+      "category": "Income Tax",
+      "legalProvisions": ["Section 263"],
+      "court": "High Court",
+      "jurisdiction": "Bombay",
+      "year": 2022,
+      "claimAmount": 18.5,
+      "outcome": "government_lost",
+      "department": "Income Tax Department",
+      "summary": "Revision order under Section 263 set aside. Principal Commissioner held to have acted without jurisdiction as the original order was not erroneous and prejudicial to revenue.",
+      "nlpReference": "NLP 2010 §5.3"
+    },
+
+    {
+      "id": "CASE-006",
+      "category": "Income Tax",
+      "legalProvisions": ["Section 263"],
+      "court": "High Court",
+      "jurisdiction": "Bombay",
+      "year": 2021,
+      "claimAmount": 11.3,
+      "outcome": "government_lost",
+      "department": "Income Tax Department",
+      "summary": "Section 263 revision quashed. Court held that where two views are possible, the Commissioner cannot invoke revisional jurisdiction merely because one view is more favourable to revenue.",
+      "nlpReference": "NLP 2010 §5.3"
+    },
+
+    {
+      "id": "CASE-007",
+      "category": "Income Tax",
+      "legalProvisions": ["Section 68"],
+      "court": "High Court",
+      "jurisdiction": "Calcutta",
+      "year": 2023,
+      "claimAmount": 31.0,
+      "outcome": "government_won",
+      "department": "Income Tax Department",
+      "summary": "Addition under Section 68 sustained. Assessee failed to satisfactorily explain the source and creditworthiness of cash credits received.",
+      "nlpReference": "NLP 2010 §5.3"
+    },
+
+    {
+      "id": "CASE-008",
+      "category": "Customs and Excise",
+      "legalProvisions": ["Section 28", "Customs Act 1962"],
+      "court": "High Court",
+      "jurisdiction": "Bombay",
+      "year": 2022,
+      "claimAmount": 16.4,
+      "outcome": "government_lost",
+      "department": "Customs Department",
+      "summary": "Demand notice under Section 28 set aside. Court held that extended period of limitation was not invocable as there was no suppression of facts or fraud on the part of the importer.",
+      "nlpReference": "NLP 2010 §4.2"
+    },
+
+    {
+      "id": "CASE-009",
+      "category": "Customs and Excise",
+      "legalProvisions": ["Section 28", "Customs Act 1962"],
+      "court": "High Court",
+      "jurisdiction": "Bombay",
+      "year": 2021,
+      "claimAmount": 9.7,
+      "outcome": "government_lost",
+      "department": "Customs Department",
+      "summary": "Classification dispute resolved against department. Imported goods correctly classified under the heading claimed by the importer based on functional use and technical specifications.",
+      "nlpReference": "NLP 2010 §4.2"
+    },
+
+    {
+      "id": "CASE-010",
+      "category": "Customs and Excise",
+      "legalProvisions": ["Section 14", "Customs Act 1962"],
+      "court": "Supreme Court",
+      "jurisdiction": "National",
+      "year": 2020,
+      "claimAmount": 45.0,
+      "outcome": "government_won",
+      "department": "Customs Department",
+      "summary": "Valuation of imported goods upheld. Supreme Court confirmed that transaction value can be rejected where there is a relationship between buyer and seller that has influenced the price.",
+      "nlpReference": "NLP 2010 §4.2"
+    },
+
+    {
+      "id": "CASE-011",
+      "category": "Service and Employment",
+      "legalProvisions": ["Article 311", "Article 14", "Constitution of India"],
+      "court": "High Court",
+      "jurisdiction": "Allahabad",
+      "year": 2023,
+      "claimAmount": 3.8,
+      "outcome": "government_lost",
+      "department": "Ministry of Railways",
+      "summary": "Dismissal order set aside. Court found that the enquiry proceedings were vitiated by violation of principles of natural justice — the employee was not given adequate opportunity to cross-examine witnesses.",
+      "nlpReference": "NLP 2010 §3.2"
+    },
+
+    {
+      "id": "CASE-012",
+      "category": "Service and Employment",
+      "legalProvisions": ["Article 311", "Article 16"],
+      "court": "High Court",
+      "jurisdiction": "Allahabad",
+      "year": 2022,
+      "claimAmount": 2.9,
+      "outcome": "government_lost",
+      "department": "Ministry of Railways",
+      "summary": "Compulsory retirement held to be punitive in nature. Court found that the order was passed without following the procedure prescribed for a major penalty under the service rules.",
+      "nlpReference": "NLP 2010 §3.2"
+    },
+
+    {
+      "id": "CASE-013",
+      "category": "Service and Employment",
+      "legalProvisions": ["Article 16", "Article 14"],
+      "court": "High Court",
+      "jurisdiction": "Madras",
+      "year": 2021,
+      "claimAmount": 4.1,
+      "outcome": "government_lost",
+      "department": "Ministry of Defence",
+      "summary": "Denial of promotion quashed. Court held that the DPC had not followed the prescribed procedure and that the comparative merit assessment was arbitrary.",
+      "nlpReference": "NLP 2010 §3.2"
+    },
+
+    {
+      "id": "CASE-014",
+      "category": "Service and Employment",
+      "legalProvisions": ["Article 311"],
+      "court": "High Court",
+      "jurisdiction": "Madras",
+      "year": 2020,
+      "claimAmount": 1.9,
+      "outcome": "government_won",
+      "department": "Ministry of Defence",
+      "summary": "Dismissal upheld. Court found that the domestic enquiry was conducted fairly and that the findings of misconduct were based on cogent evidence.",
+      "nlpReference": "NLP 2010 §3.2"
+    },
+
+    {
+      "id": "CASE-015",
+      "category": "Service and Employment",
+      "legalProvisions": ["Article 21", "Article 16"],
+      "court": "Supreme Court",
+      "jurisdiction": "National",
+      "year": 2022,
+      "claimAmount": 6.5,
+      "outcome": "government_lost",
+      "department": "Ministry of Finance",
+      "summary": "Mass transfer orders set aside. Court held that transfer of a large group of employees without individual reason or application of mind was arbitrary and violated Article 14.",
+      "nlpReference": "NLP 2010 §3.2"
+    },
+
+    {
+      "id": "CASE-016",
+      "category": "Land Acquisition",
+      "legalProvisions": ["Section 11A", "Land Acquisition Act 1894"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2023,
+      "claimAmount": 28.0,
+      "outcome": "government_lost",
+      "department": "Delhi Development Authority",
+      "summary": "Acquisition lapsed under Section 11A. Court held that the award was not passed within two years of the declaration, resulting in deemed lapse of the entire acquisition proceeding.",
+      "nlpReference": "NLP 2010 §4.1"
+    },
+
+    {
+      "id": "CASE-017",
+      "category": "Land Acquisition",
+      "legalProvisions": ["Section 23", "Section 28A", "Land Acquisition Act 1894"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2022,
+      "claimAmount": 19.5,
+      "outcome": "government_lost",
+      "department": "NHAI",
+      "summary": "Enhanced compensation awarded. Court found that the Land Acquisition Collector had not considered comparable sales in the vicinity and the award was inadequate.",
+      "nlpReference": "NLP 2010 §4.1"
+    },
+
+    {
+      "id": "CASE-018",
+      "category": "Land Acquisition",
+      "legalProvisions": ["Section 4", "Section 6", "RFCTLARR Act 2013"],
+      "court": "High Court",
+      "jurisdiction": "Punjab and Haryana",
+      "year": 2023,
+      "claimAmount": 42.0,
+      "outcome": "government_lost",
+      "department": "Haryana Urban Development Authority",
+      "summary": "Acquisition quashed for non-compliance with social impact assessment requirements under the 2013 Act. Court held that the urgency clause was invoked improperly.",
+      "nlpReference": "NLP 2010 §4.1"
+    },
+
+    {
+      "id": "CASE-019",
+      "category": "Land Acquisition",
+      "legalProvisions": ["Section 23", "RFCTLARR Act 2013"],
+      "court": "High Court",
+      "jurisdiction": "Punjab and Haryana",
+      "year": 2021,
+      "claimAmount": 15.3,
+      "outcome": "government_won",
+      "department": "Haryana Urban Development Authority",
+      "summary": "Compensation quantum upheld. Court confirmed that the Collector had correctly applied the statutory multiplier and solatium provisions and the award was in accordance with the 2013 Act.",
+      "nlpReference": "NLP 2010 §4.1"
+    },
+
+    {
+      "id": "CASE-020",
+      "category": "Land Acquisition",
+      "legalProvisions": ["Section 11A", "Land Acquisition Act 1894"],
+      "court": "Supreme Court",
+      "jurisdiction": "National",
+      "year": 2020,
+      "claimAmount": 67.0,
+      "outcome": "government_lost",
+      "department": "Ministry of Railways",
+      "summary": "Large scale acquisition for railway corridor lapsed. Supreme Court held that piecemeal awards passed beyond the statutory period invalidated the entire acquisition.",
+      "nlpReference": "NLP 2010 §4.1"
+    },
+
+    {
+      "id": "CASE-021",
+      "category": "Contractual Payment",
+      "legalProvisions": ["Section 73", "Indian Contract Act 1872", "Arbitration Act 1996"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2023,
+      "claimAmount": 35.0,
+      "outcome": "government_lost",
+      "department": "NHAI",
+      "summary": "Arbitral award enforced against NHAI. Court refused to set aside the award under Section 34 as there was no patent illegality and the dispute was purely factual.",
+      "nlpReference": "NLP 2010 §6.1"
+    },
+
+    {
+      "id": "CASE-022",
+      "category": "Contractual Payment",
+      "legalProvisions": ["Section 73", "Indian Contract Act 1872"],
+      "court": "High Court",
+      "jurisdiction": "Bombay",
+      "year": 2022,
+      "claimAmount": 22.7,
+      "outcome": "government_lost",
+      "department": "Ministry of Defence",
+      "summary": "Contractor's claim for price escalation upheld. Court found that the contract clause allowing unilateral variation of payment terms was unconscionable and unenforceable.",
+      "nlpReference": "NLP 2010 §6.1"
+    },
+
+    {
+      "id": "CASE-023",
+      "category": "Contractual Payment",
+      "legalProvisions": ["Arbitration Act 1996", "Section 34"],
+      "court": "High Court",
+      "jurisdiction": "Bombay",
+      "year": 2021,
+      "claimAmount": 18.0,
+      "outcome": "government_lost",
+      "department": "Ministry of Defence",
+      "summary": "Section 34 petition dismissed. Court held that the arbitral award did not conflict with public policy of India and the government's challenge was merely a disguised appeal on merits.",
+      "nlpReference": "NLP 2010 §6.1"
+    },
+
+    {
+      "id": "CASE-024",
+      "category": "Contractual Payment",
+      "legalProvisions": ["Arbitration Act 1996", "Section 11"],
+      "court": "High Court",
+      "jurisdiction": "Madras",
+      "year": 2022,
+      "claimAmount": 41.5,
+      "outcome": "government_won",
+      "department": "Tamil Nadu PWD",
+      "summary": "Contractor's application for appointment of arbitrator dismissed. Court held that the dispute fell outside the arbitration clause and the government's preliminary objection on scope was valid.",
+      "nlpReference": "NLP 2010 §6.1"
+    },
+
+    {
+      "id": "CASE-025",
+      "category": "Contractual Payment",
+      "legalProvisions": ["Section 73", "Indian Contract Act 1872"],
+      "court": "District Court",
+      "jurisdiction": "Chennai",
+      "year": 2023,
+      "claimAmount": 8.9,
+      "outcome": "settled",
+      "department": "Tamil Nadu PWD",
+      "summary": "Payment dispute between contractor and department settled through Lok Adalat. Both parties agreed on a negotiated figure representing 78% of the claimed amount.",
+      "nlpReference": "NLP 2010 §6"
+    },
+
+    {
+      "id": "CASE-026",
+      "category": "General Civil",
+      "legalProvisions": ["Article 226", "Constitution of India"],
+      "court": "High Court",
+      "jurisdiction": "Kerala",
+      "year": 2023,
+      "claimAmount": 12.0,
+      "outcome": "government_lost",
+      "department": "Kerala State Government",
+      "summary": "Writ petition allowed. State government's decision to cancel a licence was found to be arbitrary and in violation of principles of natural justice — no opportunity of hearing was given.",
+      "nlpReference": "NLP 2010 §3.1"
+    },
+
+    {
+      "id": "CASE-027",
+      "category": "General Civil",
+      "legalProvisions": ["Article 226", "Article 14"],
+      "court": "High Court",
+      "jurisdiction": "Kerala",
+      "year": 2022,
+      "claimAmount": 7.3,
+      "outcome": "government_lost",
+      "department": "Kerala State Government",
+      "summary": "Government tender process quashed. Court found that the evaluation criteria were changed post-submission of bids, which was arbitrary and favoured a particular bidder.",
+      "nlpReference": "NLP 2010 §3.1"
+    },
+
+    {
+      "id": "CASE-028",
+      "category": "General Civil",
+      "legalProvisions": ["Article 300", "Constitution of India", "Section 80 CPC"],
+      "court": "High Court",
+      "jurisdiction": "Calcutta",
+      "year": 2021,
+      "claimAmount": 24.0,
+      "outcome": "government_won",
+      "department": "West Bengal State Government",
+      "summary": "Suit for damages against State dismissed. Court found that the act complained of was a sovereign function and the State was protected under the doctrine of sovereign immunity.",
+      "nlpReference": "NLP 2010 §3.1"
+    },
+
+    {
+      "id": "CASE-029",
+      "category": "General Civil",
+      "legalProvisions": ["Right to Information Act 2005", "Section 19"],
+      "court": "High Court",
+      "jurisdiction": "Delhi",
+      "year": 2023,
+      "claimAmount": 2.1,
+      "outcome": "government_lost",
+      "department": "Ministry of Finance",
+      "summary": "Department directed to disclose file noting. Court held that the claimed exemption under Section 8(1)(e) was not applicable as the information did not relate to a fiduciary relationship.",
+      "nlpReference": "NLP 2010 §3.1"
+    },
+
+    {
+      "id": "CASE-030",
+      "category": "General Civil",
+      "legalProvisions": ["Article 226", "Article 21"],
+      "court": "Supreme Court",
+      "jurisdiction": "National",
+      "year": 2022,
+      "claimAmount": 55.0,
+      "outcome": "government_lost",
+      "department": "Ministry of Environment",
+      "summary": "Environmental clearance quashed. Supreme Court found that the EIA report was inadequate and the public hearing process was not conducted in accordance with the EIA Notification 2006.",
+      "nlpReference": "NLP 2010 §3.1"
+    }
+
+  ]
+}

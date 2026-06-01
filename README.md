@@ -271,7 +271,7 @@ web-app/
 
 ## Built By
 
-**Bandi Snehal**
+*Srikar Kenche**
 3rd Year B.Tech — AI & Data Science
 
 *Built because the problem is real 
